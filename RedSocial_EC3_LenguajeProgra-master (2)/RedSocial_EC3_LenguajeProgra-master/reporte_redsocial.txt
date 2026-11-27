@@ -1,0 +1,12 @@
+========================================
+   REPORTE GENERAL - RED SOCIAL (C++)
+========================================
+Total de usuarios: 1
+Total de publicaciones: 0
+Promedio de posts/usuario: 0
+
+Usuario: @pepe
+  Amigos (0): Ninguno
+  Publicaciones (0):
+    - (Sin publicaciones)
+----------------------------------------
